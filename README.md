@@ -2,10 +2,13 @@
 
 > A curated collection of **45** real prompts and outputs from GPT Image 2 (OpenAI's next-gen autoregressive image model), sourced from public X posts with full attribution.
 
+[![Live on gptimage2.design](https://img.shields.io/badge/Live-gptimage2.design-6466F1?style=for-the-badge&logo=openai&logoColor=white)](https://gptimage2.design/gpt-image-2-prompts)
+&nbsp;
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Last Updated](https://img.shields.io/badge/updated-2026-04-20-blue)](#news)
+[![Last Updated](https://img.shields.io/badge/updated-2026--04--20-blue)](#news)
+[![Stars](https://img.shields.io/github/stars/lumian2015/awesome-gpt-image-2-prompts?style=social)](https://github.com/lumian2015/awesome-gpt-image-2-prompts)
 
-👉 **Want to run these prompts?** Try them live at **[gptimage2.design/gpt-image-2-prompts](https://gptimage2.design/gpt-image-2-prompts)** — paste any prompt into our generator in one click.
+👉 **Want to run these prompts live?** [**gptimage2.design/gpt-image-2-prompts**](https://gptimage2.design/gpt-image-2-prompts) — paste any prompt into our generator in one click.
 
 ---
 
