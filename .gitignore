@@ -1,0 +1,6 @@
+# Traceability dump from scripts/build-awesome-repo.ts — not for git
+.cases.json
+
+# OS cruft
+.DS_Store
+Thumbs.db

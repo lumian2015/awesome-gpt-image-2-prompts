@@ -1,0 +1,31 @@
+MIT License for any tools/scripts in this repo.
+
+# Curation layer
+
+Curation, structure, editorial text, and category taxonomy in this
+repository are licensed under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to copy, redistribute, remix, transform, and build upon the
+material in any medium or format for any purpose, including commercially,
+under the following terms:
+
+- Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made.
+
+# Third-party content
+
+Prompt texts remain copyright of their original authors. They are
+displayed here under the same industry-standard convention as public
+"awesome-X-prompts" lists, with direct attribution to the source tweet.
+If you are the author of any included prompt and wish it removed, email
+support@gptimage2.design.
+
+Result-image thumbnails are displayed as low-resolution fair-use previews
+linked to the source tweet. They are hosted locally in `images/` to
+protect against link rot; original rights remain with the authors.
+
+# Scripts
+
+Any helper scripts in this repo (e.g. for regenerating the README from a
+JSON source of truth) are MIT-licensed. See headers where applicable.
